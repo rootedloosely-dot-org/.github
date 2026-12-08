@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rootedloosely-dot-org/.github/hee-haw/logo/rl-mark-light.svg">
-  <img alt="rootedloosely" src="https://raw.githubusercontent.com/rootedloosely-dot-org/.github/hee-haw/logo/rl-mark-dark.svg" width="132">
-</picture>
+<img alt="rootedloosely" src="https://raw.githubusercontent.com/rootedloosely-dot-org/.github/hee-haw/logo/rl-mark-avatar.png" width="132">
 
 # rootedloosely
 
