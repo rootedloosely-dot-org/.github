@@ -21,6 +21,26 @@ to the few companies that own it.
 - **A framework other groups can fork** and run their own instance of, so the
   work reaches places we cannot.
 
+### Right now
+
+- **[Who Watches Fort Collins?](https://focovote.rootedloosely.com/)** — a
+  phone-first, plain-language explainer of the city's draft policy on
+  surveillance technology: what happened with Flock, the five questions any
+  privacy rule should answer, who decides, and how to make your voice heard.
+- **[Records requests](https://focovote.rootedloosely.com/records)** about Fort
+  Collins surveillance technology, tracked in the open.
+- **[The People's AI station](https://github.com/rootedloosely-dot-org/rootedloosely-station)** —
+  a walk-up AI kiosk for a public library that shows each patron exactly what
+  leaves the building; it answers, or searches only after the patron sees and
+  approves the outgoing text.
+
+## Open source
+
+- [rootedloosely-station](https://github.com/rootedloosely-dot-org/rootedloosely-station) —
+  the station, AGPL-3.0.
+- This profile and its mark — documents and templates CC BY-SA 4.0, code
+  AGPL-3.0.
+
 ## Principles, in priority order
 
 1. AI responsibility, education, exposure and autonomy.
