@@ -4,20 +4,30 @@
 
 **A framework for steering AI toward people.**
 
-We are a community effort, started in Northern Colorado, working on exposure,
-education, enablement and resources: helping ordinary people understand,
-question and shape AI and the infrastructure behind it, instead of leaving that
-to the few companies that own it.
+We are a small volunteer group in Northern Colorado. Free, nonpartisan AI
+education, public-interest AI-safety research, and free public access to AI —
+built to be copied anywhere.
 
 ## What we work on
 
-- **Plain-language explainers** of the AI systems and public decisions that
-  affect people, written to be read by neighbours rather than specialists.
-- **The public record**: who decided what about surveillance technology,
-  automated decisions and public-technology buying, and how to respond through
-  official channels.
-- **Hands-on access**: community sessions and try-it stations where people can
-  use the tools themselves and see what they do.
+- **Understand AI** — free, open sessions on one question at a time (jobs, data
+  centers, chatbots and children, the risks of very capable systems), with the
+  strongest case on each side and its sources, then the room. Plain-language
+  guides to AI laws and to local decisions about AI: what a rule does, who it
+  affects, and the arguments for and against, without telling anyone how to
+  vote.
+- **Test AI safety** — public-interest safety tests of AI agents in simulated
+  settings, e.g. whether an agent running a simulated water or power plant
+  skips a safety step, silences an alarm or overrides a limit when it is rushed
+  or the safe path is blocked. Every test, method and result is published for
+  free, promptly and in full; we do not test for pay, and no company can
+  approve or hold back a finding.
+- **Use AI for free** — a walk-up station at the library and a growing set of
+  community nodes, on open models running on equipment we or a partner library
+  own. Before anything leaves the device you see exactly what would be sent,
+  and personal details are stripped first; nothing is kept after the session.
+- **Take part** — free weekend research sprints and study groups on AI safety,
+  in public rooms across Northern Colorado and online. You do not need to code.
 - **A framework other groups can fork** and run their own instance of, so the
   work reaches places we cannot.
 
@@ -38,6 +48,9 @@ to the few companies that own it.
 
 - [rootedloosely-station](https://github.com/rootedloosely-dot-org/rootedloosely-station) —
   the station, AGPL-3.0.
+- [rootedloosely-tools](https://github.com/rootedloosely-dot-org/rootedloosely-tools) —
+  the framework's plain Go tooling (effort graph, policy authority graph,
+  palette, prose gate, deck renderer), AGPL-3.0.
 - This profile and its mark — documents and templates CC BY-SA 4.0, code
   AGPL-3.0.
 
