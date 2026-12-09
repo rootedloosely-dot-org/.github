@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rootedloosely-dot-org/.github/hee-haw/logo/rl-mark-light.svg">
-  <img alt="rootedloosely" src="https://raw.githubusercontent.com/rootedloosely-dot-org/.github/hee-haw/logo/rl-mark-dark.svg" width="132">
-</picture>
+<img alt="rootedloosely" src="https://raw.githubusercontent.com/rootedloosely-dot-org/.github/hee-haw/logo/rl-mark-avatar.png" width="132">
 
 # rootedloosely
 
@@ -52,7 +49,7 @@ to the few companies that own it.
 ## Where to find us
 
 - Website: [rootedloosely.org](https://rootedloosely.org)
-- Email: contact@rootedloosely.org
+- Email: contact@rootedloosely.org <!-- gate:allow-line: the org's public contact address, already on rootedloosely.org -->
 
 rootedloosely is forming as a Colorado not-for-profit. Its commitments are set
 out in its charter, and use of the name is governed by its trademark policy.

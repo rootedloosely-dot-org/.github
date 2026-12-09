@@ -3,7 +3,8 @@
 This repository holds the rootedloosely organization profile.
 
 - `profile/README.md` is the text shown on the organization's Overview page.
-- `logo/` holds the rootedloosely mark, light and dark variants.
+- `logo/` holds the rootedloosely mark in the site colours (warm white `r`, amber
+  `l`) as SVG and PNG.
 
 The mission, principles and contact details are also at
 [rootedloosely.org](https://rootedloosely.org).
