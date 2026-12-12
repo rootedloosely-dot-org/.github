@@ -33,12 +33,6 @@ built to be copied anywhere.
 
 ### Right now
 
-- **[Who Watches Fort Collins?](https://focovote.rootedloosely.com/)** — a
-  phone-first, plain-language explainer of the city's draft policy on
-  surveillance technology: what happened with Flock, the five questions any
-  privacy rule should answer, who decides, and how to make your voice heard.
-- **[Records requests](https://focovote.rootedloosely.com/records)** about Fort
-  Collins surveillance technology, tracked in the open.
 - **[The People's AI station](https://github.com/rootedloosely-dot-org/rootedloosely-station)** —
   a walk-up AI kiosk for a public library that shows each patron exactly what
   leaves the building; it answers, or searches only after the patron sees and
